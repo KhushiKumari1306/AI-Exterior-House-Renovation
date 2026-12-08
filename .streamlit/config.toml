@@ -1,0 +1,8 @@
+[server]
+maxUploadSize = 20  # MB; photos are downscaled to 1280 px after upload
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1F3A5F"

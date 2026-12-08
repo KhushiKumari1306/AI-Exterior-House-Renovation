@@ -1,0 +1,17 @@
+[project]
+name = "exterior-renovation-planner"
+version = "1.0.0"
+description = "AI-based exterior house renovation visualisation and cost estimation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
